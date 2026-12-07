@@ -90,7 +90,7 @@ This adds one marked block to `~/.agents/AGENTS.md` if you have that file, or to
 
 ## Use it in ChatGPT
 
-ChatGPT has no skills folder, so the kit carries the same rules as one block of text. Copy the contents of [custom-instructions.txt](custom-instructions.txt) into **Settings > Personalization > Custom instructions**. The block is under 1,500 characters, the limit on ChatGPT's free plans.
+ChatGPT has no skills folder, so the kit carries the same rules as one block of text. In ChatGPT on the web, open **Settings**, select **Personalization**, and under **Custom instructions** select **ChatGPT**. Paste the contents of [custom-instructions.txt](custom-instructions.txt) there. The block is under 1,500 characters, the limit on ChatGPT's free plans.
 
 Codex takes its custom instructions from `AGENTS.md`, which the rules block in the preceding section covers.
 
