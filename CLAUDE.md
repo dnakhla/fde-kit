@@ -8,6 +8,7 @@ This is a public kit of agent skills for forward deployed engineers. A stranger 
 
 - `skills/<name>/SKILL.md`: one skill each. `install.sh` copies them to `~/.agents/skills` and links them into `~/.claude/skills`.
 - `rules/fde-rules.md`: the optional rules block, between `fde-kit:start` and `fde-kit:end` markers. `install.sh --rules` adds it.
+- `custom-instructions.txt`: the same rules as one pasteable block for ChatGPT. Keep it under 1,500 characters, the limit on ChatGPT's free plans (help.openai.com/en/articles/8096356, read 2026-12-07); `test.sh` checks it.
 - `EVIDENCE.md`: every source, what the kit takes from it, and when it was checked.
 - `test.sh`: runs the installer against throwaway home folders and checks each skill's frontmatter.
 
@@ -28,4 +29,4 @@ This is a public kit of agent skills for forward deployed engineers. A stranger 
 sh test.sh
 ```
 
-It prints `ok: 14 skills, 6 checks`. Update the count in `README.md` and here when a skill is added.
+It prints `ok: 14 skills, 7 checks`. Update the count in `README.md` and here when a skill is added.

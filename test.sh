@@ -50,4 +50,6 @@ for d in "$src"/skills/*/; do
   sed -n 3p "$s" | grep -q '^description: [^:]*$' || fail "$b: description missing or has a colon in it"
   [ "$(sed -n 4p "$s")" = "---" ] || fail "$b: frontmatter is not three lines"
 done
-echo "ok: $n skills, 6 checks"
+# 7. The ChatGPT block fits the free plans' 1,500-character limit.
+[ "$(wc -m < "$src/custom-instructions.txt")" -lt 1500 ] || fail "custom-instructions.txt is 1,500 characters or more"
+echo "ok: $n skills, 7 checks"
